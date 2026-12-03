@@ -73,8 +73,8 @@ main {
 }
 
 #clear-filters {
-    background-color: #ffffff;
-    color: #1f60af;
+    background-color: #1f60af;
+    color: white;
     border: 1px solid #1f60af;
     border-radius: 5px;
     padding: 10px 16px;
@@ -84,7 +84,7 @@ main {
 }
 
 #clear-filters:hover {
-    background-color: #e4edf8;
+    background-color: #173e6c;
 }
 
 #clear-filters:focus-visible {
